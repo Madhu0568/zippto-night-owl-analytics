@@ -89,9 +89,25 @@ pytest tests/test_metrics.py -v
 streamlit run dashboard/app.py
 ```
 
+## Key Documents
+
+- **1-Page CFO Memo (PDF):** [reports/cfo_memo.pdf](reports/cfo_memo.pdf)
+- **Full Project Report (PDF):** [reports/zippto_final_report.pdf](reports/zippto_final_report.pdf)
+- **Executed Analysis Notebook:** [notebooks/zippto_analysis.ipynb](notebooks/zippto_analysis.ipynb)
+- **SQL Query Suite:** [sql/business_metrics.sql](sql/business_metrics.sql) · [sql/data_quality.sql](sql/data_quality.sql) · [sql/unit_economics.sql](sql/unit_economics.sql) · [sql/experiment_analysis.sql](sql/experiment_analysis.sql)
+- **Official 12-Question Answer Table:** [outputs/answer_table.csv](outputs/answer_table.csv)
+- **Auditable Cleaning Log:** [outputs/cleaning_log.csv](outputs/cleaning_log.csv)
+
 ## Streamlit Community Cloud Deployment
 
-1. Push this repository to a **public** GitHub repo.
-2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app**.
-3. Select repository, branch `main`, and entry point `dashboard/app.py`.
-4. Click **Deploy!** (All compact pre-aggregated Parquet cubes and PDFs are included — no raw 37 MB CSV or secrets required.)
+1. Push this repository to a **public** GitHub repo named `zippto-night-owl-analytics`.
+2. Go to [share.streamlit.io](https://share.streamlit.io) → **Create app** → **Deploy a public app from GitHub**.
+3. Select repository `<your-username>/zippto-night-owl-analytics`, branch `main`, and main file path `dashboard/app.py`.
+4. Under **Advanced settings**, choose Python `3.11` (recommended) and leave secrets blank (none required).
+5. Click **Deploy!** All compact pre-aggregated Parquet cubes (`data/processed/dashboard/`, ~3.6 MB total) and PDFs (`reports/*.pdf`) are committed directly — no raw 37 MB CSV or authentication required.
+
+### Public URLs (replace `<your-username>` after pushing)
+- **GitHub Repository:** `https://github.com/<your-username>/zippto-night-owl-analytics`
+- **Full Report PDF:** `https://github.com/<your-username>/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf`
+- **1-Page CFO Memo PDF:** `https://github.com/<your-username>/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf`
+- **Live Streamlit Dashboard:** assigned upon deployment on `share.streamlit.io` (typically `https://<app-name>.streamlit.app`)
