@@ -1,0 +1,80 @@
+{
+  "selected_model": "Damped Holt-Winters (weekly)",
+  "backtest_window": "Weeks 15-16 (14-day holdout)",
+  "backtest_metrics": {
+    "Seasonal Naive (7-day lag)": {
+      "mae": 19.36,
+      "rmse": 27.33,
+      "mape_pct": 3.91
+    },
+    "Damped Holt-Winters (weekly)": {
+      "mae": 15.49,
+      "rmse": 20.27,
+      "mape_pct": 3.12
+    },
+    "OLS Trend + Day-of-Week": {
+      "mae": 23.6,
+      "rmse": 26.7,
+      "mape_pct": 4.61
+    }
+  },
+  "historical_total_8w": 29343,
+  "last_4w_actual_orders": 14280,
+  "next_4w_forecast_total": 14157.0,
+  "next_4w_forecast_ci95": [
+    12631.0,
+    15682.0
+  ],
+  "next_4w_control_scaled_forecast": 14082.0,
+  "weekly_forecast": [
+    {
+      "week": 17,
+      "forecast_orders": 3543.6,
+      "ci80_low": 3329.7,
+      "ci80_high": 3757.3,
+      "ci95_low": 3216.8,
+      "ci95_high": 3870.4,
+      "ctrl_forecast_orders": 3496.4,
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-29",
+      "orders_per_store_night": 31.6
+    },
+    {
+      "week": 18,
+      "forecast_orders": 3539.9,
+      "ci80_low": 3300.7,
+      "ci80_high": 3778.9,
+      "ci95_low": 3174.3,
+      "ci95_high": 3905.3,
+      "ctrl_forecast_orders": 3512.8,
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-06",
+      "orders_per_store_night": 31.6
+    },
+    {
+      "week": 19,
+      "forecast_orders": 3537.6,
+      "ci80_low": 3275.6,
+      "ci80_high": 3799.3,
+      "ci95_low": 3136.9,
+      "ci95_high": 3938.1,
+      "ctrl_forecast_orders": 3528.5,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "orders_per_store_night": 31.6
+    },
+    {
+      "week": 20,
+      "forecast_orders": 3536.1,
+      "ci80_low": 3253.2,
+      "ci80_high": 3819.0,
+      "ci95_low": 3103.4,
+      "ci95_high": 3968.7,
+      "ctrl_forecast_orders": 3543.8,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "orders_per_store_night": 31.6
+    }
+  ],
+  "note": "Daily uncertainty intervals are summed conservatively for weekly totals; actual weekly error scales closer to sqrt(7) than 7."
+}

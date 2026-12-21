@@ -1,0 +1,97 @@
+# 🦉 Zippto Night Owl — End-to-End Data Analytics & BI Project
+
+**Is midnight-to-4 AM grocery delivery profitable, habit-forming, and improved by free delivery?**
+
+This portfolio-grade analytics project evaluates 16 weeks (340,249 raw rows → **316,981 clean delivered orders**) across Bengaluru, Mumbai, Gurugram, and Hyderabad using Python, SQLite, SciPy/Statsmodels, Plotly, Streamlit, and ReportLab.
+
+---
+
+## Executive Verdict: **MODIFY** (Do Not Expand Blindly, Do Not Stop Outright)
+
+| Pillar | Finding | Key Evidence |
+|---|---|---|
+| **Profitability** | Currently **loss-making** | Night CM is **−₹21.52/order** (−₹6.32 L / 8 wks) vs **+₹97.17/order** day |
+| **City Split** | Tier-1 clears breakeven at ₹25 fee | Bengaluru (45.0) & Mumbai (40.1 orders/store-night) beat 37.1 breakeven; Hyderabad (−₹52.14) & Gurugram (−₹50.65) bleed −₹5.29 L |
+| **Customer Habit** | Strong repeat & SLA | **85.72%** night repeat rate; **80.31%** on-time delivery (vs 66.58% day) |
+| **Free-Delivery Test** | **Novelty collapse** | Pooled +14.85% lift fades to **−0.03% by Week 16** while destroying ₹2.63 L in variable CM |
+
+**Action Plan:** End blanket free delivery immediately → keep Bengaluru & Mumbai (4 stores each) → pilot consolidating Gurugram & Hyderabad from 4 stores to 2 night hubs → audit night refund drivers (2.72% vs 1.81% day).
+
+---
+
+## Project Architecture
+
+```text
+zippto-night-owl-analytics/
+├── .streamlit/config.toml         # Custom BI theme
+├── data/
+│   ├── README.md                  # Data dictionary + download instructions
+│   └── processed/dashboard/       # Compact Parquet cubes (for cloud deployment)
+├── notebooks/
+│   └── zippto_analysis.ipynb      # Fully executed end-to-end analysis notebook
+├── sql/
+│   ├── data_quality.sql           # Duplicate, UTC, test, city & refund audit SQL
+│   ├── business_metrics.sql       # Exact SQLite queries for Q1–Q12
+│   ├── unit_economics.sql         # Store-night spine, store/hour/week P&L SQL
+│   └── experiment_analysis.sql    # User-level randomization, ITT & novelty SQL
+├── src/
+│   ├── config.py                  # Paths, constants & cost_sheet.json loader
+│   ├── data_cleaning.py           # Auditable cleaning pipeline & SQLite builder
+│   ├── analysis.py                # Q1–Q12 runner & cross-time behaviour (Bonus A)
+│   ├── unit_economics.py          # CM breakdowns, breakeven & CFO scenarios
+│   ├── experiment.py              # SRM, z-test, Welch t-test, bootstrap CIs, novelty
+│   ├── forecasting.py             # 4-week night demand forecast (Bonus B)
+│   ├── ask_data.py                # Safe natural-language query router (Bonus C)
+│   ├── generate_reports.py        # Matplotlib figures + 1-page CFO memo + full PDF
+│   └── build_notebook.py          # Programmatic notebook builder & executor
+├── dashboard/
+│   └── app.py                     # 7-page interactive Streamlit + Plotly dashboard
+├── reports/
+│   ├── figures/                   # High-res charts
+│   ├── cfo_memo.pdf               # One-page executive CFO memorandum
+│   └── zippto_final_report.pdf    # Full multi-page analytics report
+├── outputs/
+│   ├── answer_table.csv           # Official 12 questions, answers & SQL
+│   ├── cleaning_log.csv           # Auditable transformation log
+│   └── *.json / *.csv             # Structured analytical outputs
+├── tests/
+│   └── test_metrics.py            # Automated pytest verification suite
+└── requirements.txt
+```
+
+## Key Visuals
+
+![City Unit Economics](reports/figures/fig3_city_unit_economics.png)
+![Experiment Novelty Decay](reports/figures/fig5_experiment_novelty.png)
+![4-Week Demand Forecast](reports/figures/fig8_forecast_4w.png)
+
+## Reproduce Locally
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Download raw dataset into data/raw/
+#    https://d2ufls9ug2ki79.cloudfront.net/uploaded/1797833337810-zippto_night_owl_v1.1.zip
+
+# 3. Run full pipeline
+python -m src.data_cleaning
+python -m src.analysis
+python -m src.unit_economics
+python -m src.experiment
+python -m src.forecasting
+python -m src.generate_reports
+
+# 4. Run automated validation tests
+pytest tests/test_metrics.py -v
+
+# 5. Launch interactive dashboard
+streamlit run dashboard/app.py
+```
+
+## Streamlit Community Cloud Deployment
+
+1. Push this repository to a **public** GitHub repo.
+2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app**.
+3. Select repository, branch `main`, and entry point `dashboard/app.py`.
+4. Click **Deploy!** (All compact pre-aggregated Parquet cubes and PDFs are included — no raw 37 MB CSV or secrets required.)

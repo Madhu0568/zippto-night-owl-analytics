@@ -1,0 +1,103 @@
+{
+  "total_customers": 42000,
+  "night_buyers": 8968,
+  "night_buyer_penetration_pct": 21.35238095238095,
+  "night_repeat_rate_pct": 85.71587867975022,
+  "avg_night_orders_per_buyer": 3.2719669937555755,
+  "median_night_orders_per_buyer": 3.0,
+  "avg_weeks_active_per_buyer": 2.7085191793041927,
+  "cross_time": {
+    "night_users_day_pre_mean": 3.4539473684210527,
+    "other_users_day_pre_mean": 3.399128118188423,
+    "pre_diff": 0.05481925023262946,
+    "pre_t_stat": 1.5134826229698761,
+    "pre_p_value": 0.13017930176960812,
+    "night_users_day_post_mean": 3.4391168599464765,
+    "other_users_day_post_mean": 3.437303221118915,
+    "post_diff": 0.001813638827561359,
+    "post_t_stat": 0.04988965453952157,
+    "post_p_value": 0.9602110190431956,
+    "did_diff": -0.05300561140506792,
+    "did_t_stat": -1.7013571388232551,
+    "did_p_value": 0.08889780166648435,
+    "night_users_day_post_gmv_mean": 1976.5446788581623,
+    "other_users_day_post_gmv_mean": 1978.0212672559942,
+    "night_users_total_orders_post": 6.711083853702052,
+    "other_users_total_orders_post": 3.437303221118915
+  },
+  "repeat_by_city": [
+    {
+      "city_clean": "Bengaluru",
+      "night_users": 3089,
+      "repeat_users": 2655,
+      "avg_night_orders": 3.26,
+      "repeat_rate_pct": 85.9501
+    },
+    {
+      "city_clean": "Gurugram",
+      "night_users": 1583,
+      "repeat_users": 1359,
+      "avg_night_orders": 3.3095,
+      "repeat_rate_pct": 85.8497
+    },
+    {
+      "city_clean": "Hyderabad",
+      "night_users": 1560,
+      "repeat_users": 1321,
+      "avg_night_orders": 3.2442,
+      "repeat_rate_pct": 84.6795
+    },
+    {
+      "city_clean": "Mumbai",
+      "night_users": 2736,
+      "repeat_users": 2352,
+      "avg_night_orders": 3.2796,
+      "repeat_rate_pct": 85.9649
+    }
+  ],
+  "repeat_by_experiment": [
+    {
+      "experiment_group": "control",
+      "night_users": 4426,
+      "repeat_users": 3685,
+      "avg_night_orders": 3.0703,
+      "avg_weeks_active": 2.5879,
+      "repeat_rate_pct": 83.258
+    },
+    {
+      "experiment_group": "free_delivery",
+      "night_users": 4542,
+      "repeat_users": 4002,
+      "avg_night_orders": 3.4685,
+      "avg_weeks_active": 2.8261,
+      "repeat_rate_pct": 88.111
+    }
+  ],
+  "frequency_distribution": [
+    {
+      "order_bucket": "1 order",
+      "customers": 1281,
+      "pct": 14.2841
+    },
+    {
+      "order_bucket": "2 orders",
+      "customers": 2056,
+      "pct": 22.926
+    },
+    {
+      "order_bucket": "3 orders",
+      "customers": 2060,
+      "pct": 22.9706
+    },
+    {
+      "order_bucket": "4-5 orders",
+      "customers": 2646,
+      "pct": 29.5049
+    },
+    {
+      "order_bucket": "6+ orders",
+      "customers": 925,
+      "pct": 10.3145
+    }
+  ]
+}

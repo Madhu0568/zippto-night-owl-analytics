@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & OS
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Raw / large local datasets (download instructions in data/README.md)
+data/raw/
+data/processed/*.db
+data/processed/clean_orders.parquet
+data/processed/delivered_orders.parquet
+*.zip
