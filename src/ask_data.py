@@ -192,7 +192,7 @@ def answer_question(prompt: str) -> Tuple[str, str, str]:
     if any(k in q for k in ["on-time", "ontime", "on time", "sla", "delivery time"]):
         return (
             f"On-time delivery: **Night {ans['q5_ontime_night_pct']:.2f}%** vs **Day {ans['q5_ontime_day_pct']:.2f}%**.",
-            f"Average delivery time is **{ans['q5_avg_deliv_min_night']:.2f} min** at night vs **{ans['q5_avg_deliv_min_day']:.2f} min** during the day (lower traffic improves SLA despite higher rider payouts).",
+            f"Average delivery time is **{ans['q5_avg_deliv_min_night']:.2f} min** at night vs **{ans['q5_avg_deliv_min_day']:.2f} min** during the day — night on-time % looks higher solely because promised SLA is **15.0 min at night vs 10.0 min during the day**.",
             "On-time defined as delivered_minutes <= promised_minutes.",
         )
 

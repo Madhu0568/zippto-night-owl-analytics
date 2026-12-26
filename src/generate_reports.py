@@ -692,9 +692,11 @@ def build_full_report_pdf(figs: Dict[str, Path]) -> Path:
     story.append(Image(str(figs["hourly"]), width=178 * mm, height=70 * mm))
     story.append(Paragraph(
         f"There are zero orders placed between 04:00 and 05:59 IST. During Night Owl hours (00:00–03:59), "
-        f"<b>71.8% of volume concentrates in 00:00–01:59 IST</b>. Faster night roads raise on-time SLA from "
-        f"{ans['q5_ontime_day_pct']:.2f}% to <b>{ans['q5_ontime_night_pct']:.2f}%</b> (8.53 min avg vs 9.57 min day), "
-        f"but refund rate jumps 50% (<b>{ans['q9_refund_rate_night_pct']:.2f}%</b> vs <b>{ans['q9_refund_rate_day_pct']:.2f}%</b>) "
+        f"<b>71.8% of volume concentrates in 00:00–01:59 IST</b>. Night on-time SLA appears higher at "
+        f"<b>{ans['q5_ontime_night_pct']:.2f}%</b> vs {ans['q5_ontime_day_pct']:.2f}% day <b>only because the promised window is "
+        f"15.0 min at night vs 10.0 min during the day</b> — actual delivery is slower "
+        f"({ans['q5_avg_deliv_min_night']:.2f} min night vs {ans['q5_avg_deliv_min_day']:.2f} min day). "
+        f"Meanwhile, refund rate jumps 50% (<b>{ans['q9_refund_rate_night_pct']:.2f}%</b> vs <b>{ans['q9_refund_rate_day_pct']:.2f}%</b>) "
         f"and cancellations rise from 2.49% to 4.10%.",
         st["body"],
     ))

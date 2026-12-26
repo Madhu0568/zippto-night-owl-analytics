@@ -659,9 +659,10 @@ elif page == "2. Night vs Day Analysis":
         """
         <div class="callout callout-amber">
           <strong>Key Operational Tradeoff (Post-Launch Full Baseline):</strong>
-          Night orders achieve <strong>80.31% on-time delivery</strong> (8.53 min avg) vs 66.58% during the day (9.57 min avg) due to lighter traffic —
-          yet <strong>refund rate is 50% higher</strong> (2.72% vs 1.81%) and cancellation rate is higher (4.10% vs 2.49%).
-          Also, <strong>71.8% of night volume</strong> concentrates in the first two hours (00:00–01:59 IST).
+          Night on-time % appears higher (<strong>80.31%</strong> vs 66.58% day) <strong>because the promised SLA is 50% longer at night (15.0 min vs 10.0 min day)</strong> —
+          actual delivery is actually <strong>37% slower</strong> (<strong>12.51 min</strong> night vs <strong>9.12 min</strong> day).
+          Meanwhile, <strong>refund rate is 50% higher</strong> (2.72% vs 1.81%), cancellations rise (4.10% vs 2.49%),
+          and <strong>71.8% of night volume</strong> concentrates in 00:00–01:59 IST.
         </div>
         """,
         unsafe_allow_html=True,
@@ -1073,8 +1074,8 @@ elif page == "5. Customer Behaviour":
     )
     st.plotly_chart(_style_fig(fig_coh, 360), use_container_width=True)
     st.caption(
-        "Retention trend: across every launch cohort (W9–W15), ~31–34% of night buyers return the very next week (W+1), "
-        "and retention stays remarkably flat at **29–33% through W+7** — classic evidence of a stable, recurring core cohort rather than a one-time novelty drop."
+        "Retention trend: across every launch cohort (W9–W15), ~31.1–34.0% of night buyers return the very next week (W+1), "
+        "and retention holds steady at **27.3–33.2% through W+7** — classic evidence of a stable, recurring core cohort rather than a one-time novelty drop."
     )
 
     st.markdown('<div class="section-title">Bonus B: Four-Week Night Demand Forecast (Full Baseline, Wks 17–20)</div>', unsafe_allow_html=True)
