@@ -18,8 +18,8 @@ This portfolio-grade analytics project evaluates 16 weeks (340,249 raw rows → 
 
 - **Live Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
 - **GitHub Repository:** [github.com/Madhu0568/zippto-night-owl-analytics](https://github.com/Madhu0568/zippto-night-owl-analytics)
-- **Full Report (PDF):** [reports/zippto_final_report.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf)
-- **1-Page CFO Memo (PDF):** [reports/cfo_memo.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf)
+- **Full Report (PDF):** [reports/zippto_final_report.pdf](https://raw.githubusercontent.com/Madhu0568/zippto-night-owl-analytics/main/reports/zippto_final_report.pdf)
+- **1-Page CFO Memo (PDF):** [reports/cfo_memo.pdf](https://raw.githubusercontent.com/Madhu0568/zippto-night-owl-analytics/main/reports/cfo_memo.pdf)
 
 ---
 
