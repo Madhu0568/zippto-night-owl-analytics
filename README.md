@@ -8,6 +8,12 @@ This portfolio-grade analytics project evaluates 16 weeks (340,249 raw rows → 
 
 ---
 
+## Demo
+
+**Live interactive demo:** [Open the Zippto Night Owl Dashboard](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
+
+---
+
 ## Live Dashboard & Public Links
 
 - **Live Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
