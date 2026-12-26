@@ -102,12 +102,12 @@ streamlit run dashboard/app.py
 
 1. Push this repository to a **public** GitHub repo named `zippto-night-owl-analytics`.
 2. Go to [share.streamlit.io](https://share.streamlit.io) → **Create app** → **Deploy a public app from GitHub**.
-3. Select repository `<your-username>/zippto-night-owl-analytics`, branch `main`, and main file path `dashboard/app.py`.
+3. Select repository `Madhu0568/zippto-night-owl-analytics`, branch `main`, and main file path `dashboard/app.py`.
 4. Under **Advanced settings**, choose Python `3.11` (recommended) and leave secrets blank (none required).
 5. Click **Deploy!** All compact pre-aggregated Parquet cubes (`data/processed/dashboard/`, ~3.6 MB total) and PDFs (`reports/*.pdf`) are committed directly — no raw 37 MB CSV or authentication required.
 
-### Public URLs (replace `<your-username>` after pushing)
+### Public URLs
 - **Live Streamlit Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
-- **GitHub Repository:** `https://github.com/Madhu0568/zippto-night-owl-analytics`
-- **Full Report PDF:** `https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf`
-- **1-Page CFO Memo PDF:** `https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf`
+- **GitHub Repository:** [github.com/Madhu0568/zippto-night-owl-analytics](https://github.com/Madhu0568/zippto-night-owl-analytics)
+- **Full Report PDF:** [reports/zippto_final_report.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf)
+- **1-Page CFO Memo PDF:** [reports/cfo_memo.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf)
