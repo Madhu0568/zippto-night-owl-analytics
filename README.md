@@ -1,8 +1,19 @@
 # 🦉 Zippto Night Owl — End-to-End Data Analytics & BI Project
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
+
 **Is midnight-to-4 AM grocery delivery profitable, habit-forming, and improved by free delivery?**
 
 This portfolio-grade analytics project evaluates 16 weeks (340,249 raw rows → **316,981 clean delivered orders**) across Bengaluru, Mumbai, Gurugram, and Hyderabad using Python, SQLite, SciPy/Statsmodels, Plotly, Streamlit, and ReportLab.
+
+---
+
+## Live Dashboard & Public Links
+
+- **Live Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
+- **GitHub Repository:** [github.com/Madhu0568/zippto-night-owl-analytics](https://github.com/Madhu0568/zippto-night-owl-analytics)
+- **Full Report (PDF):** [reports/zippto_final_report.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf)
+- **1-Page CFO Memo (PDF):** [reports/cfo_memo.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf)
 
 ---
 
@@ -98,16 +109,15 @@ streamlit run dashboard/app.py
 - **Official 12-Question Answer Table:** [outputs/answer_table.csv](outputs/answer_table.csv)
 - **Auditable Cleaning Log:** [outputs/cleaning_log.csv](outputs/cleaning_log.csv)
 
-## Streamlit Community Cloud Deployment
+## Deployment Details (Streamlit Community Cloud)
 
-1. Push this repository to a **public** GitHub repo named `zippto-night-owl-analytics`.
-2. Go to [share.streamlit.io](https://share.streamlit.io) → **Create app** → **Deploy a public app from GitHub**.
-3. Select repository `Madhu0568/zippto-night-owl-analytics`, branch `main`, and main file path `dashboard/app.py`.
-4. Under **Advanced settings**, choose Python `3.11` (recommended) and leave secrets blank (none required).
-5. Click **Deploy!** All compact pre-aggregated Parquet cubes (`data/processed/dashboard/`, ~3.6 MB total) and PDFs (`reports/*.pdf`) are committed directly — no raw 37 MB CSV or authentication required.
+This project is deployed live on **Streamlit Community Cloud** from the public repository:
 
-### Public URLs
-- **Live Streamlit Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
-- **GitHub Repository:** [github.com/Madhu0568/zippto-night-owl-analytics](https://github.com/Madhu0568/zippto-night-owl-analytics)
-- **Full Report PDF:** [reports/zippto_final_report.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf)
-- **1-Page CFO Memo PDF:** [reports/cfo_memo.pdf](https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf)
+- **Repository:** `Madhu0568/zippto-night-owl-analytics`
+- **Branch:** `main`
+- **Entry point:** `dashboard/app.py`
+- **Python version:** `3.11` (no secrets or raw 37 MB CSV required)
+- **Data source:** compact pre-aggregated Parquet cubes committed in `data/processed/dashboard/` (~3.6 MB total) and generated PDFs in `reports/`
+- **Access:** public, no login required — [Open Live Dashboard](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
+
+Any push to `main` on `Madhu0568/zippto-night-owl-analytics` automatically triggers a redeploy.
