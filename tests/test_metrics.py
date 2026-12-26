@@ -120,3 +120,27 @@ def test_experiment_denominators_and_novelty():
     assert bal["n_free_delivery"] + bal["n_control"] == 42000
     assert bal["srm_pass"] is True
     assert exp["novelty_trend"]["week9_lift_pct"] > exp["novelty_trend"]["week16_lift_pct"]
+
+
+def test_audit_checkpoints_and_scope_distinction(delivered, cube, metrics):
+    post = delivered[delivered["since_launch"] == 1]
+    assert len(post) == 173726
+    assert len(post[post["is_night"] == 1]) == 29343
+    assert np.isclose(post["contribution_margin"].mean(), 77.13, atol=0.01)
+    assert np.isclose(post[post["is_night"] == 1]["contribution_margin"].mean(), -21.52, atol=0.01)
+    assert np.isclose(post[post["is_night"] == 0]["contribution_margin"].mean(), 97.17, atol=0.01)
+    assert int(post[(post["is_night"] == 1) & (post["experiment_group"] == "free_delivery")].shape[0]) * 25 == 393850
+    assert np.isclose(cube[cube["since_launch"] == 1]["orders"].sum(), 173726)
+
+
+def test_ask_the_data_intents():
+    from src.ask_data import SUGGESTED_QUESTIONS, answer_question
+    for q in SUGGESTED_QUESTIONS:
+        h, d, m = answer_question(q)
+        assert len(h) > 10 and len(d) > 10 and len(m) > 10
+        assert "₹-" not in h and "₹-" not in d
+    assert "16.89%" in answer_question("What is the night-order share?")[0]
+    assert "₹475.08" in answer_question("What is the average order value?")[0]
+    assert "316,981" in answer_question("How many total delivered orders?")[0]
+    assert "Hyderabad" in answer_question("Which city loses the most money at night?")[0]
+    assert "−0.03%" in answer_question("Does free delivery improve night demand?")[0]

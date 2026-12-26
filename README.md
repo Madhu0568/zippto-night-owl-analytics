@@ -107,7 +107,7 @@ streamlit run dashboard/app.py
 5. Click **Deploy!** All compact pre-aggregated Parquet cubes (`data/processed/dashboard/`, ~3.6 MB total) and PDFs (`reports/*.pdf`) are committed directly — no raw 37 MB CSV or authentication required.
 
 ### Public URLs (replace `<your-username>` after pushing)
-- **GitHub Repository:** `https://github.com/<your-username>/zippto-night-owl-analytics`
-- **Full Report PDF:** `https://github.com/<your-username>/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf`
-- **1-Page CFO Memo PDF:** `https://github.com/<your-username>/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf`
-- **Live Streamlit Dashboard:** assigned upon deployment on `share.streamlit.io` (typically `https://<app-name>.streamlit.app`)
+- **Live Streamlit Dashboard:** [zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app](https://zippto-night-owl-analytics-m9pnmx8gabmb9dhorng4ih.streamlit.app/)
+- **GitHub Repository:** `https://github.com/Madhu0568/zippto-night-owl-analytics`
+- **Full Report PDF:** `https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/zippto_final_report.pdf`
+- **1-Page CFO Memo PDF:** `https://github.com/Madhu0568/zippto-night-owl-analytics/blob/main/reports/cfo_memo.pdf`
